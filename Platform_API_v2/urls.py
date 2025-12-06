@@ -11,7 +11,7 @@ schema_view = get_schema_view(
         title="My API",
         default_version='v1',
         description="API documentation for my project",
-        contact=openapi.Contact(email="your@email.com"),
+        contact=openapi.Contact(email="onene244@email.com"),
         license=openapi.License(name="BSD License"),
     ),
     public=True,
